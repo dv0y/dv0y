@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" width="800" height="320">
+<rect width="800" height="320" rx="14" fill="#0a0a0a" stroke="#333"/>
+<rect width="800" height="40" rx="14" fill="#161616"/>
+<circle cx="26" cy="20" r="6" fill="#444"/><circle cx="48" cy="20" r="6" fill="#666"/><circle cx="70" cy="20" r="6" fill="#999"/>
+<text x="400" y="26" text-anchor="middle" fill="#888" font-size="14" font-family="'Fira Code',Consolas,monospace">root@dv0y: ~</text>
+<g stroke="#2e2e2e" stroke-width="1.2" fill="none" opacity="0.8">
+<line x1="800" y1="40" x2="950.0" y2="40.0"/>
+<line x1="800" y1="40" x2="929.9" y2="115.0"/>
+<line x1="800" y1="40" x2="875.0" y2="169.9"/>
+<line x1="800" y1="40" x2="800.0" y2="190.0"/>
+<line x1="800" y1="40" x2="725.0" y2="169.9"/>
+<line x1="800" y1="40" x2="670.1" y2="115.0"/>
+<line x1="800" y1="40" x2="650.0" y2="40.0"/>
+<line x1="800" y1="40" x2="670.1" y2="-35.0"/>
+<line x1="800" y1="40" x2="725.0" y2="-89.9"/>
+<line x1="800" y1="40" x2="800.0" y2="-110.0"/>
+<line x1="800" y1="40" x2="875.0" y2="-89.9"/>
+<line x1="800" y1="40" x2="929.9" y2="-35.0"/>
+<polygon points="837.5,40.0 832.5,58.8 818.8,72.5 800.0,77.5 781.2,72.5 767.5,58.8 762.5,40.0 767.5,21.2 781.2,7.5 800.0,2.5 818.8,7.5 832.5,21.2 837.5,40.0"/>
+<polygon points="867.5,40.0 858.5,73.8 833.8,98.5 800.0,107.5 766.2,98.5 741.5,73.8 732.5,40.0 741.5,6.2 766.2,-18.5 800.0,-27.5 833.8,-18.5 858.5,6.2 867.5,40.0"/>
+<polygon points="897.5,40.0 884.4,88.8 848.8,124.4 800.0,137.5 751.2,124.4 715.6,88.8 702.5,40.0 715.6,-8.8 751.2,-44.4 800.0,-57.5 848.8,-44.4 884.4,-8.8 897.5,40.0"/>
+<polygon points="927.5,40.0 910.4,103.8 863.8,150.4 800.0,167.5 736.2,150.4 689.6,103.8 672.5,40.0 689.6,-23.8 736.2,-70.4 800.0,-87.5 863.8,-70.4 910.4,-23.8 927.5,40.0"/>
+<polygon points="950.0,40.0 929.9,115.0 875.0,169.9 800.0,190.0 725.0,169.9 670.1,115.0 650.0,40.0 670.1,-35.0 725.0,-89.9 800.0,-110.0 875.0,-89.9 929.9,-35.0 950.0,40.0"/>
+</g>
+<line x1="715" y1="0" x2="715" y2="86.0" stroke="#555" stroke-width="1"/>
+<path d="M715 95 Q700.6 84.19999999999999 693.4 87.44" stroke="#9a9a9a" stroke-width="1.6" fill="none" stroke-linecap="round"/><path d="M715 95 Q698.8 91.39999999999999 690.7 97.52" stroke="#9a9a9a" stroke-width="1.6" fill="none" stroke-linecap="round"/><path d="M715 95 Q700.6 98.6 693.4 107.6" stroke="#9a9a9a" stroke-width="1.6" fill="none" stroke-linecap="round"/><path d="M715 95 Q706.0 104.0 701.5 115.16" stroke="#9a9a9a" stroke-width="1.6" fill="none" stroke-linecap="round"/><path d="M715 95 Q729.4 84.19999999999999 736.6 87.44" stroke="#9a9a9a" stroke-width="1.6" fill="none" stroke-linecap="round"/><path d="M715 95 Q731.2 91.39999999999999 739.3 97.52" stroke="#9a9a9a" stroke-width="1.6" fill="none" stroke-linecap="round"/><path d="M715 95 Q729.4 98.6 736.6 107.6" stroke="#9a9a9a" stroke-width="1.6" fill="none" stroke-linecap="round"/><path d="M715 95 Q724.0 104.0 728.5 115.16" stroke="#9a9a9a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<ellipse cx="715" cy="95" rx="8.1" ry="9.9" fill="#1a1a1a" stroke="#9a9a9a" stroke-width="1.2"/>
+<circle cx="715" cy="84.2" r="4.5" fill="#222" stroke="#9a9a9a"/>
+<circle cx="713.2" cy="83.3" r="1.1" fill="#e5e5e5"/><circle cx="716.8" cy="83.3" r="1.1" fill="#e5e5e5"/>
+<g font-size="19" font-family="'Fira Code',Consolas,monospace">
+<text x="34" y="92"><tspan fill="#a3a3a3">root@dv0y:~#</tspan><tspan fill="#e5e5e5"> whoami</tspan></text>
+<text x="34" y="128" fill="#c9c9c9">hai — open source translator, tool builder</text>
+<text x="34" y="172"><tspan fill="#a3a3a3">root@dv0y:~#</tspan><tspan fill="#e5e5e5"> cat mission.txt</tspan></text>
+<text x="34" y="208" fill="#c9c9c9">bringing Bahasa Indonesia to open source,</text>
+<text x="34" y="238" fill="#c9c9c9">one merged string at a time.</text>
+<text x="34" y="284"><tspan fill="#a3a3a3">root@dv0y:~#</tspan><tspan fill="#e5e5e5"> </tspan></text>
+<rect x="186" y="266" width="11" height="21" fill="#d4d4d4"><animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></rect>
+</g>
+</svg>

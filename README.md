@@ -1,67 +1,46 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:21262d&height=220&section=header&text=hai,%20i'm%20dv0y&fontSize=64&fontColor=e6edf3&fontAlignY=38&desc=video%20%C2%B7%20code%20%C2%B7%20open%20source&descSize=20&descAlignY=58&descColor=8b949e&animation=fadeIn" width="100%" alt="hai, i'm dv0y" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:050505,100:3a3a3a&height=200&section=header&text=hai%20%7C%20dv0y&fontSize=50&fontColor=e5e5e5&animation=twinkling&fontAlignY=42&desc=%24%20root%40github%3A~%23%20%40dv0y&descAlignY=68&descSize=16&descColor=a3a3a3" width="100%"/>
+
+<img src="assets/terminal.svg" alt="Terminal: hai | dv0y" width="600"/>
+<br/>
+<table width="100%">
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <img src="assets/intro.svg" alt="dv0y intro card" width="100%"/>
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <img src="assets/projects.svg" alt="dv0y projects card" width="100%"/>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=8B949E&center=true&vCenter=true&width=620&lines=turning+long+videos+into+short+stories;building+small+tools+that+save+time;translating+open+source+into+Bahasa+Indonesia" alt="typing" />
+## 🕸️ Projects
 
-<br/>
-<br/>
+| Project | Work | Status |
+|---|---|---|
+| [**GpgFrontend**](https://github.com/saturneric/GpgFrontend) | Indonesian translation, 6,392 strings, dv0y in TRANSLATORS | ✓ Merged |
+| [**Profile README**](https://github.com/dv0y) | this aesthetic profile | ● Live |
 
-<a href="https://github.com/dv0y"><img src="https://img.shields.io/badge/GitHub-dv0y-0d1117?style=for-the-badge&logo=github&logoColor=e6edf3" alt="GitHub" /></a>
+<sub><i>6,392 strings merged, in Bahasa Indonesia — open source, one merged string at a time</i></sub>
 
 </div>
 
-<br/>
-
-### ✦ about
-
-> I build small tools and short films.
-> Most days you'll find me cutting video and building tools,
-> or translating open-source software into Bahasa Indonesia.
-
-<br/>
-
-### ✦ currently
-
-- 🌐 &nbsp;**Open source i18n** — Indonesian (`id_ID`) translator for [GpgFrontend](https://github.com/saturneric/GpgFrontend)
-- 🤖 &nbsp;**Automation** — small bots and scripts that remove repetitive work
-
-<br/>
-
-### ✦ stack
+---
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,ffmpeg,git,github,linux,vscode&theme=dark&perline=10" alt="stack" />
+```bash
+root@dv0y:~$ echo "Thanks for visiting."
+Thanks for visiting.
+root@dv0y:~$ exit
+```
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=1500&color=A3A3A3&background=0D111700&center=true&vCenter=true&width=420&lines=connection+closed...;see+you+next+time." />
 
 </div>
 
-<br/>
 
-### ✦ selected work
-
-<div align="center">
-
-| project | what it is |
-|:--|:--|
-| [**GpgFrontend `id_ID`**](https://github.com/saturneric/GpgFrontend/pull/302) | full Indonesian localization, merged upstream |
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=dv0y&show_icons=true&hide_border=true&bg_color=0d1117&title_color=e6edf3&icon_color=8b949e&text_color=8b949e&ring_color=e6edf3" height="150" alt="stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dv0y&layout=compact&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e" height="150" alt="top languages" />
-
-<br/>
-<br/>
-
-<sub><i>make it clean, make it useful</i></sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:21262d,50:161b22,100:0d1117&height=120&section=footer" width="100%" alt="" />
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3a3a3a,100:050505&height=100&section=footer" width="100%"/>
