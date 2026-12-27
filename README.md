@@ -22,7 +22,6 @@
 | Project | Work | Status |
 |---|---|---|
 | [**GpgFrontend**](https://github.com/saturneric/GpgFrontend) | Indonesian translation, 6,392 strings, dv0y in TRANSLATORS | ✓ Merged |
-| [**Profile README**](https://github.com/dv0y) | this aesthetic profile | ● Live |
 
 <sub><i>6,392 strings merged, in Bahasa Indonesia — open source, one merged string at a time</i></sub>
 
